@@ -1,5 +1,15 @@
 # @eternl/cardano-address
 
+## 0.71.1
+
+### Patch Changes
+
+- Validate key and script reward credentials as 28-byte hashes before encoding. Emit canonical tagged DRep voter IDs and retain support for legacy input formats.
+- Updated dependencies
+  - @eternl/cbor@0.71.1
+  - @eternl/network-id@0.71.1
+  - @eternl/tools@0.71.1
+
 ## 0.71.0
 
 ### Minor Changes

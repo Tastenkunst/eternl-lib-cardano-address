@@ -1,6 +1,6 @@
 {
   "name": "@eternl/cardano-address",
-  "version": "0.70.3",
+  "version": "0.70.4",
   "description": "Parse, build and validate Cardano addresses and convert credential, governance and native script identifiers.",
   "license": "Apache-2.0",
   "repository": {

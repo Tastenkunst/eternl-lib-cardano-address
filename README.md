@@ -6,10 +6,11 @@ works with public data and needs no node connection or signing keys.
 
 ## Getting started
 
-The first public npm release is pending. To try the standalone source,
-use Node.js 24 and the pinned pnpm version. Run `pnpm install --frozen-lockfile`
-and `pnpm build`, then import from `./dist/index.mjs` or require
-`./dist/index.cjs`. The package exposes a single root entry.
+```sh
+npm install @eternl/cardano-address @scure/base@2.4.0
+```
+
+The package exposes a single root entry for ESM and CommonJS.
 
 ```js
 import {
@@ -68,9 +69,11 @@ it. Builders reject malformed input. Decoding an invalid identifier returns
 
 ## Development
 
-Run `pnpm typecheck`, `pnpm test`, `pnpm llms:check` and `pnpm test:packed`.
+Use Node.js 24 and the pinned pnpm version. Run `pnpm install --frozen-lockfile`
+and `pnpm build`, then `pnpm typecheck`, `pnpm test`, `pnpm llms:check` and `pnpm test:packed`.
 The packed checks load both ESM and CommonJS and compile TypeScript consumers.
 
 ## License
 
-[Apache-2.0](./LICENSE). See [NOTICE](./NOTICE) for test data provenance.
+The source and npm releases starting with 0.70.4 use [Apache-2.0](./LICENSE).
+Earlier releases retain their original terms. See [NOTICE](./NOTICE) for test data provenance.

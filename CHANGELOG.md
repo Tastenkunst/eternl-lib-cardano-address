@@ -1,5 +1,19 @@
 # @eternl/cardano-address
 
+## 0.71.0
+
+### Minor Changes
+
+- Update CBOR, network ID, primitives and tools to 0.71.0 while keeping the address API unchanged.
+
+### Patch Changes
+
+- Updated dependencies
+  - @eternl/cbor@0.71.0
+  - @eternl/network-id@0.71.0
+  - @eternl/primitives@0.71.0
+  - @eternl/tools@0.71.0
+
 ## 0.70.4
 
 ### Patch Changes

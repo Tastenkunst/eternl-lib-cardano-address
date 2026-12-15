@@ -1,5 +1,19 @@
 # @eternl/cardano-address
 
+## 0.72.0
+
+### Minor Changes
+
+- Update the internal library dependencies for the 0.72.0 release.
+
+### Patch Changes
+
+- Updated dependencies
+  - @eternl/cbor@0.72.0
+  - @eternl/network-id@0.72.0
+  - @eternl/primitives@0.72.0
+  - @eternl/tools@0.72.0
+
 ## 0.71.1
 
 ### Patch Changes

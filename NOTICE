@@ -11,3 +11,4 @@ https://github.com/Tastenkunst/eternl-lib-cbor/blob/9016768629c4b86b5a6060ef986e
 
 The Byron path-attribute example uses a synthetic root and opaque data.
 Raw Base58 vectors encode sequential byte strings with bs58 6.0.0.
+Reward and voter credential tests use synthetic repeated-byte hashes.

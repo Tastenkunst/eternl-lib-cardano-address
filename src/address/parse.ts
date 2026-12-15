@@ -53,7 +53,7 @@ export const getAddressFromBuffer = (
     // Failing to decode the address will be caught and null will be returned.
     return decodeAddress(maybeAddrBuffer)
 
-  } catch (_err: any) {}
+  } catch {}
 
   return null
 }
@@ -85,13 +85,13 @@ export const getAddressFromString = (
 
       return prefix === expected ? address : null
 
-    } catch (_err: any) { }
+    } catch { }
 
     // No bech32, try base58
 
     return getByronAddress(normalizedAddress.toString())
 
-  } catch (_err: any) {}
+  } catch {}
 
   return null
 }
@@ -118,7 +118,7 @@ export const getByronAddress  = (
 
     return address
 
-  } catch (_err: any) {}
+  } catch {}
 
   return null
 }
@@ -142,7 +142,7 @@ export const isAddressOnNetwork = (
 
       return byronNetwork.networkId === expectedNetworkId && byronNetwork.protocolMagic === getNetworkMagic(networkId)
 
-    } catch (_err: any) {
+    } catch {
 
       return false
     }

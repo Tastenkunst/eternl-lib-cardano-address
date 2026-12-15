@@ -87,11 +87,11 @@ export const getVoterBech32   = (
 
   if (voter.type.eq(VOTER_TYPE.DREP_KEY_HASH)) {
 
-    return encodeBech32(PREFIX_BECH32.DREP, toHexBuffer(`22${normalizeHash(voter.credential)}`))
+    return getDRepAddressFromKeyHash(voter.credential.toString(), false)
 
   } else if (voter.type.eq(VOTER_TYPE.DREP_SCRIPT_HASH)) {
 
-    return encodeBech32(PREFIX_BECH32.DREP_SCRIPT, toHexBuffer(`23${normalizeHash(voter.credential)}`))
+    return getDRepAddressFromKeyHash(voter.credential.toString(), true)
 
   } else if (voter.type.eq(VOTER_TYPE.CONSTITUTIONAL_COMMITTEE_HOT_KEY_HASH)) {
 

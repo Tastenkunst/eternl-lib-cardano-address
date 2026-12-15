@@ -4,7 +4,11 @@ import {
   it,
 }                             from 'vitest'
 
-import { CborHexString }      from '@eternl/cbor'
+import {
+  CborHexString,
+  createVoter,
+  VOTER_TYPE,
+}                             from '@eternl/cbor'
 import {
   encodeBech32,
   PREFIX_BECH32,
@@ -21,9 +25,21 @@ import {
   getGovActionIdProposalHash,
   getGovProposalIdFromHex,
   getPoolAddressFromKeyHash,
+  getVoterBech32,
 }                             from '../index'
 
 describe('cardano-address/credentials', () => {
+
+  it.each([false, true])('emits the tagged DRep id for voters (script %s)', script => {
+
+    const hash                = '11'.repeat(28)
+    const type                = script ? VOTER_TYPE.DREP_SCRIPT_HASH : VOTER_TYPE.DREP_KEY_HASH
+    const id                  = getVoterBech32(createVoter(type, new CborHexString(hash)))
+
+    expect(id).toBe(getDRepAddressFromKeyHash(hash, script))
+    expect(id).toMatch(/^drep1/)
+    expect(getDRepCredentialsFromAddress(id).type.toString()).toBe(script ? '1' : '0')
+  })
 
   it('encodes and decodes bech32 credential ids', () => {
 

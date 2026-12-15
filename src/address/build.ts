@@ -152,12 +152,7 @@ export const getRewardAddressFromCredential = (
   networkId:                  NetworkId
 ): Address => {
 
-  const addressType: AddressType = cred.type.eq(CREDENTIAL_TYPE.SCRIPT) ? ADDRESS_TYPE.REWARD_SCRIPT : ADDRESS_TYPE.REWARD_KEY
-  return createRewardAddress(
-    addressType,
-    getCborNetworkId(networkId),
-    cred
-  )
+  return getRewardAddressFromCred(cred.hash.toString(), networkId, cred.type.eq(CREDENTIAL_TYPE.SCRIPT))
 }
 
 export const getRewardAddressBech32FromCred = (

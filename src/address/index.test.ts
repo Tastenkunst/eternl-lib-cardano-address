@@ -29,7 +29,10 @@ import {
   getBaseAddressFromCred,
   getEnterpriseAddressFromCred,
   getFrankenAddress,
+  getRewardAddressBech32FromCred,
+  getRewardAddressBech32FromCredential,
   getRewardAddressFromCred,
+  getRewardAddressFromCredential,
   isBaseAddress,
   isByronAddress,
   isEnterpriseAddress,
@@ -46,6 +49,26 @@ import {
 }                             from './index'
 
 describe('cardano-address', () => {
+
+  it.each([false, true])('validates reward credentials before encoding (script %s)', script => {
+
+    const type                = script ? CREDENTIAL_TYPE.SCRIPT : CREDENTIAL_TYPE.KEY
+    const make                = (hex: string) => createCredential(type, new CborHexString(hex))
+
+    for (const hash of ['', 'aa', 'aa'.repeat(27), 'aa'.repeat(29), 'xx'.repeat(28)]) {
+
+      expect(() => getRewardAddressFromCredential(make(hash), 'mainnet')).toThrow()
+      expect(() => getRewardAddressBech32FromCredential(make(hash), 'mainnet')).toThrow()
+      expect(() => getRewardAddressBech32FromCred(hash, 'mainnet', script)).toThrow()
+    }
+
+    const hash                = 'aa'.repeat(28)
+    const address             = getRewardAddressBech32FromCredential(make(hash), 'mainnet')
+
+    expect(address).toBe(getRewardAddressBech32FromCred(hash, 'mainnet', script))
+    expect(isRewardAddress(address, 'mainnet')).toBe(true)
+    expect(isValidAddress(address, 'mainnet')).toBe(true)
+  })
 
   const paymentCred           = '11'.repeat(28)
   const stakeCred             = '22'.repeat(28)

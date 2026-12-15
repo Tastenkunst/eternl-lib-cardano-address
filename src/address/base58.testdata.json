@@ -1,0 +1,36 @@
+{
+  "source": {
+    "synthetic": true,
+    "bs58": "6.0.0"
+  },
+  "vectors": [
+    {
+      "dataHex": "",
+      "base58": ""
+    },
+    {
+      "dataHex": "00",
+      "base58": "1"
+    },
+    {
+      "dataHex": "000102030405060708090a0b0c0d0e0f10111213",
+      "base58": "1Bhh3pU9gLXZiNDL6PEZuEP5ri"
+    },
+    {
+      "dataHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b",
+      "base58": "18uEYg7a7p8DdMuZugMSsYkUUiRiLz2F5XKcv"
+    },
+    {
+      "dataHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "base58": "1thX6LZfHDZZKUs92febYZhYRcXddmzfzF2NvTkPNE"
+    },
+    {
+      "dataHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "base58": "1GMkH3brNXiNNs1tiFZHu4yZSRrzJwxi5wB9bHFtMinfCXNnR1adh8Vo8NTheK4evneedH4qmvjeqcBBNAefgS"
+    },
+    {
+      "dataHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+      "base58": "15ZcCXvaS3urSGBx6VcrJeVq6p6LS2N8rmx98mF7zUXP1zxtbncLyRkdKvUj621CGCZipLZQwh9Ttjb43LMDUinGcY1CohNwc5rLn3tS34rCho7C1C4sc3dvU8hAGvBbvN"
+    }
+  ]
+}

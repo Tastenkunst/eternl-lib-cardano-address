@@ -9,17 +9,17 @@ importers:
   .:
     dependencies:
       '@eternl/cbor':
-        specifier: 0.74.0
-        version: 0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
+        specifier: 0.75.0
+        version: 0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
       '@eternl/network-id':
-        specifier: 0.74.0
-        version: 0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
+        specifier: 0.75.0
+        version: 0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
       '@eternl/primitives':
-        specifier: 0.74.0
-        version: 0.74.0
+        specifier: 0.75.0
+        version: 0.75.0
       '@eternl/tools':
-        specifier: 0.74.0
-        version: 0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
+        specifier: 0.75.0
+        version: 0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
     devDependencies:
       '@changesets/cli':
         specifier: 3.1.0
@@ -111,21 +111,21 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@eternl/big@0.74.0':
-    resolution: {integrity: sha512-U3rnB58JJPMHhMCruzzaNU3U5y9/MASrPaZ07PmoO81kKgYFJdLJ7aisT+BCIMTVvjLpyJTgN/XGcWUB/HU+ZQ==, tarball: https://registry.npmjs.org/@eternl/big/-/big-0.74.0.tgz}
+  '@eternl/big@0.75.0':
+    resolution: {integrity: sha512-D3Dg2N6TzBEB96xUerzxLc5sHQ2+JKavK3OyVPtaSNH+J13Ww91gavqoWmXhz5Vv/Ou512gMsr3CgPpWpFHXKg==, tarball: https://registry.npmjs.org/@eternl/big/-/big-0.75.0.tgz}
     engines: {node: '>=22.18.0'}
 
-  '@eternl/cbor@0.74.0':
-    resolution: {integrity: sha512-ZiQAcDsydtCWklbvz34H6OxdEim2uz1OOhqrxvFQoTivLyrP7MzVPICXJ0qWfs6/bgwwUySeQja8vLEpS4bS5Q==, tarball: https://registry.npmjs.org/@eternl/cbor/-/cbor-0.74.0.tgz}
+  '@eternl/cbor@0.75.0':
+    resolution: {integrity: sha512-O1ZLdglETPNqiT4CAAUTEeEEkHdWQ2sdoPImfwJRFySQvzVhSk3ANE4jIOcuhjjRmeO5y4mlIgi3o+Yv8N1IIw==, tarball: https://registry.npmjs.org/@eternl/cbor/-/cbor-0.75.0.tgz}
 
-  '@eternl/network-id@0.74.0':
-    resolution: {integrity: sha512-bD9Vynbssdnnsxhise5yCkvGlG1mkyOLWxeCgHdihPnAQAEZ8aoW6p0adBjOn8XPymS+vxCAbVZjB2kSSxcVPQ==, tarball: https://registry.npmjs.org/@eternl/network-id/-/network-id-0.74.0.tgz}
+  '@eternl/network-id@0.75.0':
+    resolution: {integrity: sha512-TgGlwDGICptLV26ndD6BNgiY7J7XXdrk52gadU3wqzgRknnyrV/AvqFGNSM+Fqo5AsUwhVlYYimQcuf427ocBg==, tarball: https://registry.npmjs.org/@eternl/network-id/-/network-id-0.75.0.tgz}
 
-  '@eternl/primitives@0.74.0':
-    resolution: {integrity: sha512-lb4Nmhu44JkXSlPojLTfpKX/ArPJFcWvC2JYLqaQljio6QqbjDC77ARl31gfFNPB2SNyeb5a3GXaibhq4J1vEw==, tarball: https://registry.npmjs.org/@eternl/primitives/-/primitives-0.74.0.tgz}
+  '@eternl/primitives@0.75.0':
+    resolution: {integrity: sha512-U+UoTjEBt2+rEcBhLGNAvForfsaYZ3vihrQfJtI14gA8Guec9hpAAXH2c+KPih0P0uBYRJx6H3MkIqTRf5oGsg==, tarball: https://registry.npmjs.org/@eternl/primitives/-/primitives-0.75.0.tgz}
 
-  '@eternl/tools@0.74.0':
-    resolution: {integrity: sha512-sR0BxUH2PdTb0CVbU5rU++/a0Zi00fTUNEW/c6fx5t8i6BiWgB61baNiJgC3oQSBMBVYfPMf/J9i9SdbSMNz3Q==, tarball: https://registry.npmjs.org/@eternl/tools/-/tools-0.74.0.tgz}
+  '@eternl/tools@0.75.0':
+    resolution: {integrity: sha512-b0WsRxuvuWWRsQ8ZDl/gj8MUIhi5qMZSdcB8NQmC/ejuFivsHZgp7il4tCjkBElPAwsBD3homVjQl+P/hfWSiA==, tarball: https://registry.npmjs.org/@eternl/tools/-/tools-0.75.0.tgz}
     peerDependencies:
       '@noble/hashes': 2.4.0
       '@scure/base': 2.4.0
@@ -988,29 +988,29 @@ snapshots:
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
 
-  '@eternl/big@0.74.0': {}
+  '@eternl/big@0.75.0': {}
 
-  '@eternl/cbor@0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)':
+  '@eternl/cbor@0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)':
     dependencies:
-      '@eternl/big': 0.74.0
-      '@eternl/primitives': 0.74.0
-      '@eternl/tools': 0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
+      '@eternl/big': 0.75.0
+      '@eternl/primitives': 0.75.0
+      '@eternl/tools': 0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
     transitivePeerDependencies:
       - '@noble/hashes'
       - '@scure/base'
 
-  '@eternl/network-id@0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)':
+  '@eternl/network-id@0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)':
     dependencies:
-      '@eternl/tools': 0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
+      '@eternl/tools': 0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)
     transitivePeerDependencies:
       - '@noble/hashes'
       - '@scure/base'
 
-  '@eternl/primitives@0.74.0': {}
+  '@eternl/primitives@0.75.0': {}
 
-  '@eternl/tools@0.74.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)':
+  '@eternl/tools@0.75.0(@noble/hashes@2.4.0)(@scure/base@2.4.0)':
     dependencies:
-      '@eternl/big': 0.74.0
+      '@eternl/big': 0.75.0
       '@noble/hashes': 2.4.0
       '@scure/base': 2.4.0
 

@@ -1,5 +1,19 @@
 # @eternl/cardano-address
 
+## 0.77.0
+
+### Minor Changes
+
+- Align this package with the 0.77.0 release of the Eternl libraries.
+
+### Patch Changes
+
+- Updated dependencies
+  - @eternl/cbor@0.77.0
+  - @eternl/network-id@0.77.0
+  - @eternl/primitives@0.77.0
+  - @eternl/tools@0.77.0
+
 ## 0.76.0
 
 ### Minor Changes

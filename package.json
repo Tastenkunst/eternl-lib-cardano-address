@@ -1,6 +1,6 @@
 {
   "name": "@eternl/cardano-address",
-  "version": "0.77.0",
+  "version": "0.78.0",
   "description": "Parse, build and validate Cardano addresses and convert credential, governance and native script identifiers.",
   "license": "Apache-2.0",
   "repository": {
@@ -41,10 +41,10 @@
     "version-packages": "changeset version"
   },
   "dependencies": {
-    "@eternl/cbor": "0.77.0",
-    "@eternl/network-id": "0.77.0",
-    "@eternl/primitives": "0.77.0",
-    "@eternl/tools": "0.77.0"
+    "@eternl/cbor": "0.78.0",
+    "@eternl/network-id": "0.78.0",
+    "@eternl/primitives": "0.78.0",
+    "@eternl/tools": "0.78.0"
   },
   "peerDependencies": {
     "@scure/base": "2.4.0"
